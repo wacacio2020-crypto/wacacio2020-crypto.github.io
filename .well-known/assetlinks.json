@@ -1,0 +1,8 @@
+[{
+  "relation": ["delegate_permission/common.handle_all_urls"],
+  "target": {
+    "namespace": "android_app",
+    "package_name": "io.github.wacacio2020_crypto.twa",
+    "sha256_cert_fingerprints": ["76:E7:90:CC:B3:22:21:9D:C0:8A:E4:DC:3E:AC:08:C0:A3:0B:53:F8:33:00:D4:A7:C9:AE:23:00:75:AB:08:0C"]
+  }
+}]
