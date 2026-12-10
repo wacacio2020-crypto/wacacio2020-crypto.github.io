@@ -1,18 +1,39 @@
 [
   {
-    "relation": ["delegate_permission/common.handle_all_urls"],
+    "relation": [
+      "delegate_permission/common.handle_all_urls"
+    ],
     "target": {
       "namespace": "android_app",
       "package_name": "io.github.wacacio2020_crypto.twa",
-      "sha256_cert_fingerprints": ["76:E7:90:CC:B3:22:21:9D:C0:8A:E4:DC:3E:AC:08:C0:A3:0B:53:F8:33:00:D4:A7:C9:AE:23:00:75:AB:08:0C"]
+      "sha256_cert_fingerprints": [
+        "76:E7:90:CC:B3:22:21:9D:C0:8A:E4:DC:3E:AC:08:C0:A3:0B:53:F8:33:00:D4:A7:C9:AE:23:00:75:AB:08:0C"
+      ]
     }
   },
   {
-    "relation": ["delegate_permission/common.handle_all_urls"],
+    "relation": [
+      "delegate_permission/common.handle_all_urls"
+    ],
     "target": {
       "namespace": "android_app",
       "package_name": "io.github.wacacio2020_crypto.notaviva",
-      "sha256_cert_fingerprints": ["D1:12:9F:E1:44:A0:05:77:CE:A7:1C:EE:C2:40:AE:98:89:B5:6A:0A:42:36:B1:91:AA:A0:F2:FD:3E:CB:B2:76"]
+      "sha256_cert_fingerprints": [
+        "D1:12:9F:E1:44:A0:05:77:CE:A7:1C:EE:C2:40:AE:98:89:B5:6A:0A:42:36:B1:91:AA:A0:F2:FD:3E:CB:B2:76"
+      ]
+    }
+  },
+  {
+    "relation": [
+      "delegate_permission/common.handle_all_urls",
+      "delegate_permission/common.use_as_origin"
+    ],
+    "target": {
+      "namespace": "android_app",
+      "package_name": "io.github.wacacio2020.caderno.verde",
+      "sha256_cert_fingerprints": [
+        "DB:B4:11:42:67:9A:CB:35:95:9B:AC:84:05:68:EB:AD:1F:F3:96:CB:6E:57:DD:17:95:A2:66:7C:2D:03:C5:9A"
+      ]
     }
   }
 ]
